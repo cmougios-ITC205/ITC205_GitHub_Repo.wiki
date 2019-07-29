@@ -36,14 +36,12 @@
 </table>
 
 ## High-level objectives
-1. Objective 1
-2. Objective 2
-3. Objective 3
+1. Complete refactoring of all control and UI classes.
+2. Altered control and UI classes reviewed, and merged to master.
 
 ## Evaluation criteria
-1. Criteria 1
-2. Criteria 2
-3. Criteria 3
+1. Control and UI classes meet entry criteria for review.
+2. Master contains all appropriate updates from current iteration, and is fully functional.
 
 ## Work item assignments
 <table>
