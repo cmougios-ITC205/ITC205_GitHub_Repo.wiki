@@ -61,32 +61,180 @@
 
 ## Work item assignments
 <table>
-  <thead>
-    <tr>
-      <th>Work item ID</th>
-      <th>Task description</th>
-      <th>Status</th>
-      <th>Assigned to</th>
-      <th>Estimate (hours)</th>
-      <th>Time used (hours)</th>
-      <th>Time remaining (hours)</th>
-      <th>Comments</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>x.x</td>
-      <td>Small description about the task</td>
-      <td>Complete</td>
-      <td>J. Smith</td>
-      <td>0.75</td>
-      <td>0.75</td>
-      <td>0</td>
-      <td>
-        Awaiting pull request merge.
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Work item ID</th>
+<th>Task description</th>
+<th>Status</th>
+<th>Assigned to</th>
+<th>Estimate (hours)</th>
+<th>Time used (hours)</th>
+<th>Time remaining (hours)</th>
+<th>Comments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.1</td>
+<td>Refactor BorrowBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2</td>
+<td>Refactor BorrowBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3</td>
+<td>Refactor ReturnBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4</td>
+<td>Refactor ReturnBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5</td>
+<td>Refactor FixBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6</td>
+<td>Refactor FixBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.7</td>
+<td>Refactor PayFineControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.8</td>
+<td>Refactor PayFineControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.1</td>
+<td>Review BorrowBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.2</td>
+<td>Review BorrowBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.3</td>
+<td>Review ReturnBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.4</td>
+<td>Review ReturnBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.5</td>
+<td>Review FixBookControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.6</td>
+<td>Review FixBookUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.7</td>
+<td>Review PayFineControl.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">2.8</td>
+<td>Review PayFineUI.java</td>
+<td style="text-align: center;">Incomplete</td>
+<td style="text-align: center;">-</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
 </table>
 
 ## Issues
