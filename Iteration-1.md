@@ -29,6 +29,22 @@
       <td>--/AUG/19</td>
     </tr>
     <tr>
+      <td>Reviewed and merged BorrowBookUI and BorrowBookControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
+      <td>Reviewed and merged ReturnBookUI and ReturnBookControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
+      <td>Reviewed and merged FixBookUI and FixBookControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
+      <td>Reviewed and merged PayFineUI and PayFineControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
       <td>Iteration end</td>
       <td>10/AUG/19</td>
     </tr>
