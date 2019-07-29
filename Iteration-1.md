@@ -10,19 +10,27 @@
   <tbody>
     <tr>
       <td>Iteration start</td>
-      <td>15/07/2019</td>
+      <td>04/AUG/19</td>
     </tr>
     <tr>
-      <td>Additional point 1</td>
-      <td>--/--/2019</td>
+      <td>Refactored BorrowBookUI and BorrowBookControl</td>
+      <td>--/AUG/19</td>
     </tr>
     <tr>
-      <td>Additional point 2</td>
-      <td>--/--/2019</td>
+      <td>Refactored ReturnBookUI and ReturnBookControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
+      <td>Refactored FixBookUI and FixBookControl</td>
+      <td>--/AUG/19</td>
+    </tr>
+    <tr>
+      <td>Refactored PayFineUI and PayFineControl</td>
+      <td>--/AUG/19</td>
     </tr>
     <tr>
       <td>Iteration end</td>
-      <td>02/08/2019</td>
+      <td>10/AUG/19</td>
     </tr>
   </tbody>
 </table>
