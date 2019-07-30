@@ -65,7 +65,8 @@
 <tr>
 <th>Work item ID</th>
 <th>Task description</th>
-<th>Status</th>
+<th>Outcome</th>
+<th>State</th>
 <th>Assigned to</th>
 <th>Estimate (hours)</th>
 <th>Time used (hours)</th>
@@ -77,6 +78,7 @@
 <tr>
 <td style="text-align: center;">1.1</td>
 <td>Refactor BorrowBookControl.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -87,6 +89,7 @@
 <tr>
 <td style="text-align: center;">1.2</td>
 <td>Refactor BorrowBookUI.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -97,6 +100,7 @@
 <tr>
 <td style="text-align: center;">1.3</td>
 <td>Refactor ReturnBookControl.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -107,6 +111,7 @@
 <tr>
 <td style="text-align: center;">1.4</td>
 <td>Refactor ReturnBookUI.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -117,6 +122,7 @@
 <tr>
 <td style="text-align: center;">1.5</td>
 <td>Refactor FixBookControl.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -127,6 +133,7 @@
 <tr>
 <td style="text-align: center;">1.6</td>
 <td>Refactor FixBookUI.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -137,6 +144,7 @@
 <tr>
 <td style="text-align: center;">1.7</td>
 <td>Refactor PayFineControl.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -147,6 +155,7 @@
 <tr>
 <td style="text-align: center;">1.8</td>
 <td>Refactor PayFineControl.java</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -157,6 +166,7 @@
 <tr>
 <td style="text-align: center;">2.1</td>
 <td>Review BorrowBookControl.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -167,6 +177,7 @@
 <tr>
 <td style="text-align: center;">2.2</td>
 <td>Review BorrowBookUI.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -177,6 +188,7 @@
 <tr>
 <td style="text-align: center;">2.3</td>
 <td>Review ReturnBookControl.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -187,6 +199,7 @@
 <tr>
 <td style="text-align: center;">2.4</td>
 <td>Review ReturnBookUI.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -197,6 +210,7 @@
 <tr>
 <td style="text-align: center;">2.5</td>
 <td>Review FixBookControl.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -207,6 +221,7 @@
 <tr>
 <td style="text-align: center;">2.6</td>
 <td>Review FixBookUI.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -217,6 +232,7 @@
 <tr>
 <td style="text-align: center;">2.7</td>
 <td>Review PayFineControl.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -227,6 +243,7 @@
 <tr>
 <td style="text-align: center;">2.8</td>
 <td>Review PayFineUI.java</td>
+<td style="text-align: center;">2</td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
@@ -236,49 +253,43 @@
 </tr>
 </tbody>
 </table>
-
-## Issues
+<p>## Issues</p>
 <table>
-  <thead>
-    <tr>
-      <th>Issue</th>
-      <th>Mitigation</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>John unable to complete refactoring of x class</td>
-      <td>Reassigned to James</td>
-      <td>John has agreed to complete additional tasks as a part of the next iteration.</td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Mitigation</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>John unable to complete refactoring of x class</td>
+<td>Reassigned to James</td>
+<td>John has agreed to complete additional tasks as a part of the next iteration.</td>
+</tr>
+</tbody>
 </table>
-
-## Assessment
+<p>## Assessment</p>
 <table>
-  <tbody>
-    <tr>
-      <th>Assessment target</th>
-      <td>Completion of iteration within expected paramters</td>
-    </tr>
-    <tr>
-      <th>Assessment date</th>
-      <td>--/--/2019</td>
-    </tr>
-    <tr>
-      <th>Participants</th>
-      <td>John, James, Gregory</td>
-    </tr>
-    <tr>
-      <th>Project status</th>
-      <td>
-        <img src="https://i.imgur.com/Qsvn37z.png" alt="Green" />
-        <img src="https://i.imgur.com/D3fUfiJ.png" alt="Yellow" />
-        <img src="https://i.imgur.com/YVntrrd.png" alt="Red" />
-      </td>
-    </tr>
-  </tbody>
+<tbody>
+<tr>
+<th>Assessment target</th>
+<td>Completion of iteration within expected paramters</td>
+</tr>
+<tr>
+<th>Assessment date</th>
+<td>--/--/2019</td>
+</tr>
+<tr>
+<th>Participants</th>
+<td>John, James, Gregory</td>
+</tr>
+<tr>
+<th>Project status</th>
+<td><img src="https://i.imgur.com/Qsvn37z.png" alt="Green" /> <img src="https://i.imgur.com/D3fUfiJ.png" alt="Yellow" /> <img src="https://i.imgur.com/YVntrrd.png" alt="Red" /></td>
+</tr>
+</tbody>
 </table>
 
 ### Assessment against objectives
