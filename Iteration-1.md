@@ -1,5 +1,26 @@
-## Key milestones
-
+<h5>Key milestones</h5>
+<table cellspacing="0" style="border-color: #000000; border-width: 1.0px; border-style: solid;" border="1" cellpadding="10">
+<thead>
+<tr align="center" valign="middle" style="background-color: #999999;"><th>Milestone</th><th>Date</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Iteration start</td>
+<td>04/AUG/19</td>
+</tr>
+<tr>
+<td>Refactored all control and UI classes</td>
+<td>--/AUG/19</td>
+</tr>
+<tr>
+<td>Reviewed and merged all control and UI classes</td>
+<td>--/AUG/19</td>
+</tr>
+<tr>
+<td>Iteration end</td>
+<td>10/AUG/19</td>
+</tr>
+</tbody>
 </table>
 <h5>High-level objectives</h5>
 <ol>
@@ -89,9 +110,9 @@
 <td style="text-align: center;">PayFineControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -100,9 +121,9 @@
 <td style="text-align: center;">PayFineUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -111,9 +132,9 @@
 <td style="text-align: center;"><span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">BorrowBookControl.java successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -122,9 +143,9 @@
 <td style="text-align: center;">BorrowBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -133,9 +154,9 @@
 <td style="text-align: center;">ReturnBookControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java<span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -144,9 +165,9 @@
 <td style="text-align: center;">ReturnBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> </span><span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -155,9 +176,9 @@
 <td style="text-align: center;">FixBookControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java<span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -166,9 +187,9 @@
 <td style="text-align: center;">Refactor<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> </span>FixBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java<span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -177,9 +198,9 @@
 <td style="text-align: center;">PayFineControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java<span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 <tr>
@@ -188,62 +209,48 @@
 <td style="text-align: center;">PayFineUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"></span><span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">successfully merged to master</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;">-</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td> </td>
 </tr>
 </tbody>
 </table>
-<p>## Issues</p>
+<h5>Issues</h5>
 <table>
 <thead>
-<tr>
-<th>Issue</th>
-<th>Mitigation</th>
-<th>Notes</th>
-</tr>
+<tr><th>Issue</th><th>Mitigation</th><th>Notes</th></tr>
 </thead>
 <tbody>
 <tr>
-<td>John unable to complete refactoring of x class</td>
-<td>Reassigned to James</td>
-<td>John has agreed to complete additional tasks as a part of the next iteration.</td>
+<td>---</td>
+<td>---</td>
+<td>---</td>
 </tr>
 </tbody>
 </table>
-<p>## Assessment</p>
+<h5>Assessment</h5>
 <table>
 <tbody>
-<tr>
-<th>Assessment target</th>
-<td>Completion of iteration within expected paramters</td>
+<tr><th>Assessment target</th>
+<td>Completion of iteration within expected parameters</td>
 </tr>
-<tr>
-<th>Assessment date</th>
+<tr><th>Assessment date</th>
 <td>--/--/2019</td>
 </tr>
-<tr>
-<th>Participants</th>
-<td>John, James, Gregory</td>
+<tr><th>Participants</th>
+<td>Con, Craig, Henley</td>
 </tr>
-<tr>
-<th>Project status</th>
+<tr><th>Project status</th>
 <td><img src="https://i.imgur.com/Qsvn37z.png" alt="Green" /> <img src="https://i.imgur.com/D3fUfiJ.png" alt="Yellow" /> <img src="https://i.imgur.com/YVntrrd.png" alt="Red" /></td>
 </tr>
 </tbody>
 </table>
-
-### Assessment against objectives
-[Document whether you addressed the objectives as specified in the Iteration Plan.]
-
-### Work items (planned vs completed)
-[Summarize whether all Work Items planned to be addressed in the iteration were addressed, and which
-Work Items were postponed or added.]
-
-### Assessment against Evaluation Criteria Test results
-[Document whether you met the evaluation criteria as specified in the Iteration Plan.]
-
-### Other concerns and deviations
-[List other areas that have been evaluated, such as financials, or schedule deviation, as well as Stakeholder
-feedback not captured elsewhere.]
+<h5>Assessment against objectives</h5>
+<p>[Document whether you addressed the objectives as specified in the Iteration Plan.]</p>
+<h5>Work items (planned vs completed)</h5>
+<p>[Summarize whether all Work Items planned to be addressed in the iteration were addressed, and which Work Items were postponed or added.]</p>
+<h5>Assessment against Evaluation Criteria Test results</h5>
+<p>[Document whether you met the evaluation criteria as specified in the Iteration Plan.]</p>
+<h5>Other concerns and deviations</h5>
+<p>[List other areas that have been evaluated, such as financials, or schedule deviation, as well as Stakeholder feedback not captured elsewhere.]</p>
