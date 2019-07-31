@@ -231,7 +231,8 @@
         </tr>
     </tbody>
 </table>
-<h5>Issues</h5>
+
+## Issues
 <table>
   <thead>
     <tr>
@@ -249,7 +250,8 @@
   </tbody>
 </table>
 
-##Assessment
+## Assessment
+
 <table>
   <tbody>
     <tr>
@@ -275,18 +277,18 @@
   </tbody>
 </table>
 
-##Assessment against objectives
+## Assessment against objectives
 
 [Document whether you addressed the objectives as specified in the Iteration Plan.]
 
-##Work items (planned vs completed)
+## Work items (planned vs completed)
 
 [Summarize whether all Work Items planned to be addressed in the iteration were addressed, and which Work Items were postponed or added.]
 
-##Assessment against Evaluation Criteria Test results
+## Assessment against Evaluation Criteria Test results
 
 [Document whether you met the evaluation criteria as specified in the Iteration Plan.]
 
-##Other concerns and deviations
+## Other concerns and deviations
 
 [List other areas that have been evaluated, such as financials, or schedule deviation, as well as Stakeholder feedback not captured elsewhere.]
