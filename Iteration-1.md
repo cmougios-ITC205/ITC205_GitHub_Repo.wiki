@@ -14,7 +14,7 @@
 <h5>Work item assignments</h5>
 <table cellpadding="10" cellspacing="0" border="1" style="border-color: #000000; border-width: 1.0px; border-style: solid;">
 <thead>
-<tr style="background-color: #999999;"><th>Work item ID</th><th>Task description</th><th>Outcome</th><th>State</th><th>Assigned to</th><th>Estimate (hours)</th><th>Time used (hours)</th><th>Time remaining (hours)</th><th>Comments</th></tr>
+<tr align="center" valign="middle" style="background-color: #999999;"><th>Work item ID</th><th>Task description</th><th>Outcome</th><th>State</th><th>Assigned to</th><th>Estimate (hours)</th><th>Time used (hours)</th><th>Time remaining (hours)</th><th>Comments</th></tr>
 </thead>
 <tbody>
 <tr>
@@ -23,9 +23,9 @@
 <td style="text-align: center;"><span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">BorrowBookControl.java ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Con</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
@@ -34,9 +34,9 @@
 <td style="text-align: center;">BorrowBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Con</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
@@ -45,9 +45,9 @@
 <td style="text-align: center;">ReturnBookControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Craig</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
@@ -56,9 +56,9 @@
 <td style="text-align: center;">ReturnBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Craig</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
@@ -67,9 +67,9 @@
 <td style="text-align: center;">FixBookControl<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Henley</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
@@ -78,9 +78,9 @@
 <td style="text-align: center;">Refactor<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;"> </span>FixBookUI<span style="color: #000000; font-family: 'Open Sans' , sans-serif; font-size: 18.6271px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">.</span>java <span style="font-family: 'Open Sans' , sans-serif; text-shadow: none; letter-spacing: normal; margin: 0.0px; padding: 0.0px; border: 0.0px; outline: 0.0px; font-weight: 400; font-style: normal; font-size: 18.6271px; line-height: normal; color: #000000; orphans: 2; text-indent: 0.0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0.0px;">ready for review</span></td>
 <td style="text-align: center;">Incomplete</td>
 <td style="text-align: center;"><span style="color: #000000; font-family: Roboto , RobotoDraft , Helvetica , Arial , sans-serif; font-size: 13.0px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0.0px; text-transform: none; widows: 2; word-spacing: 0.0px;">Henley</span></td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
 <td> </td>
 </tr>
 <tr>
