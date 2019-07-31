@@ -1,27 +1,31 @@
 <h5>Key milestones</h5>
-<table cellspacing="0" style="border-color: #000000; border-width: 1.0px; border-style: solid;" border="1" cellpadding="10">
+<table>
 <thead>
-<tr align="center" valign="middle" style="background-color: #999999;"><th>Milestone</th><th>Date</th></tr>
+  <tr>
+    <th>Milestone</th>
+    <th>Date</th>
+  </tr>
 </thead>
 <tbody>
-<tr>
-<td>Iteration start</td>
-<td>04/AUG/19</td>
-</tr>
-<tr>
-<td>Refactored all control and UI classes</td>
-<td>--/AUG/19</td>
-</tr>
-<tr>
-<td>Reviewed and merged all control and UI classes</td>
-<td>--/AUG/19</td>
-</tr>
-<tr>
-<td>Iteration end</td>
-<td>10/AUG/19</td>
-</tr>
+  <tr>
+    <td>Iteration start</td>
+    <td>04/AUG/19</td>
+  </tr>
+  <tr>
+    <td>Refactored all control and UI classes</td>
+    <td>--/AUG/19</td>
+  </tr>
+  <tr>
+    <td>Reviewed and merged all control and UI classes</td>
+    <td>--/AUG/19</td>
+  </tr>
+  <tr>
+    <td>Iteration end</td>
+    <td>10/AUG/19</td>
+  </tr>
 </tbody>
 </table>
+
 <h5>High-level objectives</h5>
 <ol>
 <li>Complete refactoring of all control and UI classes.</li>
