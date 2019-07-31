@@ -146,10 +146,10 @@
             <td>Review BorrowBookControl.java</td>
             <td>BorrowBookControl.java successfully to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Craig</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
@@ -157,10 +157,10 @@
             <td>Review BorrowBookUI.java</td>
             <td>BorrowBookUI.java successfully merged to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Craig</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
@@ -168,10 +168,10 @@
             <td>Review ReturnBookControl.java</td>
             <td>ReturnBookControl.java successfully merged to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Henley</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
@@ -179,10 +179,10 @@
             <td>Review ReturnBookUI.java</td>
             <td>ReturnBookUI.java successfully merged to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Henley</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
@@ -190,10 +190,10 @@
             <td>Review FixBookControl.java</td>
             <td>FixBookControl.java successfully merged to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Con</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
@@ -201,10 +201,10 @@
             <td>Review FixBookUI.java</td>
             <td>FixBookUI.java successfully merged to master</td>
             <td>Incomplete</td>
-            <td>-</td>
-            <td>-</td>
+            <td>Con</td>
+            <td>1</td>
             <td>0</td>
-            <td>-</td>
+            <td>1</td>
             <td> </td>
         </tr>
         <tr>
