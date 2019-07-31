@@ -110,7 +110,7 @@
         <tr>
             <td>1.6</td>
             <td>Refactor FixBookUI.java</td>
-            <td>Refactor<span> </span>FixBookUI.java
+            <td>FixBookUI.java
                 <span>ready for review</td>
             <td>Incomplete</td>
             <td>Henley</td>
@@ -199,7 +199,7 @@
         <tr>
             <td>2.6</td>
             <td>Review FixBookUI.java</td>
-            <td>Refactor FixBookUI.java successfully merged to master</td>
+            <td>FixBookUI.java successfully merged to master</td>
             <td>Incomplete</td>
             <td>-</td>
             <td>-</td>
