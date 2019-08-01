@@ -36,31 +36,11 @@
 | ---   | ---        | ---   |
 
 ## Assessment
-
-<table>
-  <tbody>
-    <tr>
-      <th>Assessment target</th>
-      <td>Completion of iteration within expected parameters</td>
-    </tr>
-    <tr>
-      <th>Assessment date</th>
-      <td>--/--/2019</td>
-    </tr>
-    <tr>
-      <th>Participants</th>
-      <td>Con, Craig, Henley</td>
-    </tr>
-    <tr>
-      <th>Project status</th>
-      <td>
-          <img src="https://i.imgur.com/Qsvn37z.png" alt="Green" />
-          <img src="https://i.imgur.com/D3fUfiJ.png" alt="Yellow" />
-          <img src="https://i.imgur.com/YVntrrd.png" alt="Red" />
-      </td>
-    </tr>
-  </tbody>
-</table>
+| Assessment Target | Completion of iteration within expected parameters |
+|-------------------|----------------------------------------------------|
+| Assessment Date   | --/AUG/19                                          |
+| Participants      | Con, Craig, Henley                                 |
+| Project Status    | ---                                                |
 
 ## Assessment against objectives
 
