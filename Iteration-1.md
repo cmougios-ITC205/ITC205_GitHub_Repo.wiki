@@ -1,31 +1,10 @@
 ## Key milestones
-
-<table>
-<thead>
-  <tr>
-    <th>Milestone</th>
-    <th>Date</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Iteration start</td>
-    <td>04/AUG/19</td>
-  </tr>
-  <tr>
-    <td>Refactored all control and UI classes</td>
-    <td>--/AUG/19</td>
-  </tr>
-  <tr>
-    <td>Reviewed and merged all control and UI classes</td>
-    <td>--/AUG/19</td>
-  </tr>
-  <tr>
-    <td>Iteration end</td>
-    <td>10/AUG/19</td>
-  </tr>
-</tbody>
-</table>
+| Milestone                                      | Date      |
+|------------------------------------------------|-----------|
+| Iteration start                                | 04/AUG/19 |
+| Refactored all control and UI classes          | --/AUG/19 |
+| Reviewed and merged all control and UI classes | --/AUG/19 |
+| Iteration end                                  | 10/AUG/19 |
 
 ## High-level objectives
 1. Complete refactoring of all control and UI classes.
