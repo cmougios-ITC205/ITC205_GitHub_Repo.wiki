@@ -31,22 +31,9 @@
 |     2.3.3    | Mediate FixBookUI and FixBookControl        |                                                     | Incomplete |    Craig    |         1        |         0         |            1           |          |
 
 ## Issues
-<table>
-  <thead>
-    <tr>
-      <th>Issue</th>
-      <th>Mitigation</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>---</td>
-      <td>---</td>
-      <td>---</td>
-    </tr>
-  </tbody>
-</table>
+| Issue | Mitigation | Notes |
+|-------|------------|-------|
+| ---   | ---        | ---   |
 
 ## Assessment
 
