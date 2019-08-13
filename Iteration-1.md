@@ -2,12 +2,12 @@
 | Milestone                                      | Date      |
 |------------------------------------------------|-----------|
 | Iteration start                                | 04/AUG/19 |
-| Refactored all control and UI classes          | --/AUG/19 |
+| Refactored all assigned control and UI classes | --/AUG/19 |
 | Reviewed and merged all control and UI classes | --/AUG/19 |
 | Iteration end                                  | 10/AUG/19 |
 
 ## High-level objectives
-1. Complete refactoring of all control and UI classes.
+1. Complete refactoring of all assigned control and UI classes.
 2. Altered control and UI classes reviewed, and merged to master.
 
 ## Evaluation criteria
@@ -43,7 +43,7 @@
 | Project Status    | ---                                                |
 
 ## Assessment against objectives
----
+The objectives were not completely addressed. Approximately 2 thirds of the work items were completed.
 
 ## Work items (planned vs completed)
 Not all work items for iteration 1 were complete.
