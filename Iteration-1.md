@@ -46,7 +46,8 @@
 ---
 
 ## Work items (planned vs completed)
----
+Not all work items for iteration 1 were complete.
+'Refactor BorrowBookControl.java', 'Refactor BorrowBookUI.java', 'Review BorrowBookControl.java', and finally 'Review BorrowBookUI.java' were all postponed to iteration 2.
 
 ## Assessment against Evaluation Criteria Test results
 ---
