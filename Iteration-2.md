@@ -1,14 +1,14 @@
 ## Key milestones
 | Milestone                                | Date      |
 |------------------------------------------|-----------|
-| Iteration start                          | 04/AUG/19 |
+| Iteration start                          | 14/AUG/19 |
 | Refactored all classes                   | --/AUG/19 |
 | Reviewed and merged all assigned classes | --/AUG/19 |
-| Iteration end                            | 10/AUG/19 |
+| Iteration end                            | 18/AUG/19 |
 
 ## High-level objectives
 1. Complete refactoring of all assigned classes.
-2. Altered control and UI classes reviewed, and merged to master.
+2. Altered classes reviewed, and merged to master.
 
 ## Evaluation criteria
 1. Classes meet entry criteria for review.
