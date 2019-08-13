@@ -43,14 +43,16 @@
 | Project Status    | ---                                                |
 
 ## Assessment against objectives
-The objectives were not completely addressed. Approximately 2 thirds of the work items were completed.
+1. Objective #1: 4 out of 6 assigned classes were completely refactored.
+2. Objective #2: 4 out of 6 assigned classes successfully passed review and were merged to master.
 
 ## Work items (planned vs completed)
 Not all work items for iteration 1 were complete.
 'Refactor BorrowBookControl.java', 'Refactor BorrowBookUI.java', 'Review BorrowBookControl.java', and finally 'Review BorrowBookUI.java' were all postponed to iteration 2.
 
 ## Assessment against Evaluation Criteria Test results
----
+1. Evaluation Criteria #1: 2 out of 3 feature branches met review entry criteria by the iteration deadline.
+2. Evaluation Criteria #2: 2 out of 3 feature branches successfully passed review and were merged to master. Master is fully functional.
 
 ## Other concerns and deviations
 ---
