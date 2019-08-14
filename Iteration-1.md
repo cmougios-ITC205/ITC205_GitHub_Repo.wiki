@@ -31,9 +31,9 @@
 |     2.3.3    |     Mediate FixBookUI and FixBookControl    | 1. master is fully operational prior to the merge from feature branch,  2. author is notified when it is their turn to merge, 3. remote feature branch satisfies review entry-criteria prior to review (author's responsibility to amend),  4. reviewer is notified when the feature branch is ready for review,  5. author is notified of required amendments, or of successful outcome of review (ready to merge) 6. master is fully operational following the merge from feature branch |  Complete  |   Craig  |         1         |       1       |          0         |                          |
 
 ## Issues
-| Issue                                                                          | Mitigation               | Notes                                                                    |
-|--------------------------------------------------------------------------------|--------------------------|--------------------------------------------------------------------------|
-| Refactor and review of BorrowBookControl.java and BorrowBookUI.java incomplete | Postponed to iteration 2 | Inequity in workload assignments moving forward due to time restrictions |
+| Issue                                                                          	| Mitigation               	| Notes                                                                	|
+|--------------------------------------------------------------------------------	|--------------------------	|----------------------------------------------------------------------	|
+| Refactor and review of BorrowBookControl.java and BorrowBookUI.java incomplete 	| Postponed to iteration 2 	| Inequity in overall project workload assignments due to restrictions 	|
 
 ## Assessment
 | Assessment Target | Completion of iteration within expected parameters |
