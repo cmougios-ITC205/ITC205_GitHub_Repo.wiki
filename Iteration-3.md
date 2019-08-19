@@ -4,7 +4,8 @@
 | Iteration start                          | 19/AUG/19 |
 | Refactored all classes                   | --/AUG/19 |
 | Reviewed and merged all assigned classes | --/AUG/19 |
-| Iteration end                            | 23/AUG/19 |
+| Reflective summaries complete            | --/AUG/19 |
+| Iteration end (assessment submitted)     | 23/AUG/19 |
 
 ## High-level objectives
 1. Complete refactoring of all assigned classes.
