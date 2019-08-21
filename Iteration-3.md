@@ -2,7 +2,7 @@
 | Milestone                                | Date      |
 |------------------------------------------|-----------|
 | Iteration start                          | 19/AUG/19 |
-| Refactored all classes                   | --/AUG/19 |
+| Refactored all classes                   | 20/AUG/19 |
 | Reviewed and merged all assigned classes | --/AUG/19 |
 | Reflective summaries complete            | --/AUG/19 |
 | Iteration end (assessment submitted)     | 23/AUG/19 |
