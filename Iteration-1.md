@@ -2,8 +2,8 @@
 | Milestone                                      | Date      |
 |------------------------------------------------|-----------|
 | Iteration start                                | 04/AUG/19 |
-| Refactored all assigned control and UI classes | --/AUG/19 |
-| Reviewed and merged all control and UI classes | --/AUG/19 |
+| Refactored all assigned control and UI classes | N/A       |
+| Reviewed and merged all control and UI classes | N/A       |
 | Iteration end                                  | 10/AUG/19 |
 
 ## High-level objectives
@@ -38,9 +38,9 @@
 ## Assessment
 | Assessment Target | Completion of iteration within expected parameters |
 |-------------------|----------------------------------------------------|
-| Assessment Date   | --/AUG/19                                          |
-| Participants      | Con, Craig, Henley                                 |
-| Project Status    | ---                                                |
+| Assessment Date   | 14/AUG/19                                          |
+| Participants      | Craig, Henley                                      |
+| Project Status    | Behind-Schedule                                    |
 
 ## Assessment against objectives
 1. Objective #1: 4 out of 6 assigned classes were completely refactored.
@@ -55,4 +55,4 @@ Not all work items for iteration 1 were complete.
 2. Evaluation Criteria #2: 2 out of 3 feature branches successfully passed review and were merged to master. Master is fully functional.
 
 ## Other concerns and deviations
----
+Work requirement capability concerns for a particular team member. See the 'issues' section of this assessment.
