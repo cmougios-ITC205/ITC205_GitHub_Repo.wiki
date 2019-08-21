@@ -31,25 +31,25 @@
 |     2.3.3    	|     Mediate book.java and Calendar.java     	| 1. master is fully operational prior to the merge from feature branch,  2. author is notified when it is their turn to merge, 3. remote feature branch satisfies review entry-criteria prior to review (author's responsibility to amend),  4. reviewer is notified when the feature branch is ready for review,  5. author is notified of required amendments, or of successful outcome of review (ready to merge) 6. master is fully operational following the merge from feature branch 	| Incomplete 	|    Con   	|         1         	|       0       	|          1         	|          	|
 
 ## Issues
-| Issue | Mitigation | Notes |
-|-------|------------|-------|
-| ---   | ---        | ---   |
+None.
 
 ## Assessment
 | Assessment Target | Completion of iteration within expected parameters |
 |-------------------|----------------------------------------------------|
-| Assessment Date   | --/AUG/19                                          |
-| Participants      | Con, Craig, Henley                                 |
-| Project Status    | ---                                                |
+| Assessment Date   | 21/AUG/19                                          |
+| Participants      | Henley                                             |
+| Project Status    | On-schedule                                        |
 
 ## Assessment against objectives
----
+1. All assigned classes were successfully refactored before the iteration deadline.
+2. All altered classes were successfully reviewed and merged to master before the iteration deadline.
 
 ## Work items (planned vs completed)
----
+All work items were completed before the iteration deadline.
 
 ## Assessment against Evaluation Criteria Test results
----
+1. All classes met entry criteria for review.
+2. Master contained all appropriate updates from iteration 2, and was fully functional, by the iteration 2 deadline.
 
 ## Other concerns and deviations
----
+Late assessment of iteration due to miscommunication of who was to do scribe the assessment.
