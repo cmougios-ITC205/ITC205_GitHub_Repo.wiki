@@ -2,8 +2,8 @@
 | Milestone                                | Date      |
 |------------------------------------------|-----------|
 | Iteration start                          | 14/AUG/19 |
-| Refactored all classes                   | --/AUG/19 |
-| Reviewed and merged all assigned classes | --/AUG/19 |
+| Refactored all classes                   | 17/AUG/19 |
+| Reviewed and merged all assigned classes | 17/AUG/19 |
 | Iteration end                            | 18/AUG/19 |
 
 ## High-level objectives
