@@ -47,12 +47,18 @@
 
 ## Assessment against objectives
 ---
+1. All assigned classes were successfully refactored before the iteration deadline
+2. All altered classes were successfully reviewed with the exception of Con's class as he was unable to complete the review feedback. All other classes were merged to master before the iteration deadline.
 
 ## Work items (planned vs completed)
 ---
+Of the 4 remaining work items, 3 items were satisfactorily completed.
 
 ## Assessment against Evaluation Criteria Test results
 ---
+All classes met entry criteria for review.
+Master contained most updates from iteration 3, and was fully functional, by the iteration 3 deadline.
 
 ## Other concerns and deviations
 ---
+Incomplete work items.
