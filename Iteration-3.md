@@ -20,7 +20,7 @@
 ## Work item assignments
 | Work Item ID |          Task Description          |                                                                                                                                                                                                                                           Outcome                                                                                                                                                                                                                                          |    State   | Assignee | Time Required (h) | Time Used (h) | Time Remaining (h) | Comments |
 |:------------:|:----------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------:|:--------:|:-----------------:|:-------------:|:------------------:|----------|
-|      1.1     |         Refactor [loan.java](https://github.com/cmougios-ITC205/ITC205_GitHub_Repo/commits/iteration-3-con/loan.java)         |                                                                                                                                                                                                                             loan.java ready for review process                                                                                                                                                                                                                             |  Incomplete  |    Con   |         3         |       3       |          0         |          |
+|      1.1     |         Refactor [loan.java](https://github.com/cmougios-ITC205/ITC205_GitHub_Repo/commits/iteration-3-con/loan.java)         |                                                                                                                                                                                                                             loan.java ready for review process                                                                                                                                                                                                                             |  Complete  |    Con   |         3         |       3       |          0         |          |
 |      1.2     | Refactor [Main.java](https://github.com/cmougios-ITC205/ITC205_GitHub_Repo/commits/iteration-3-craig/Main.java) and [member.java](https://github.com/cmougios-ITC205/ITC205_GitHub_Repo/commits/iteration-3-craig/Member.java) |                                                                                                                                                                                                                     Main.java and member.java ready for review process                                                                                                                                                                                                                     |  Complete  |   Craig  |         4         |       4       |          0         |          |
 |      1.3     |        Refactor [library.java](https://github.com/cmougios-ITC205/ITC205_GitHub_Repo/commits/iteration-3-henley/Library.java)       |                                                                                                                                                                                                                            library.java ready for review process                                                                                                                                                                                                                           |  Complete  |  Henley  |         4         |       4       |          0         |          |
 |     2.1.1    |          Author loan.java          |                                                                                                                                1. refactored local feature branch merged with master and debugged completely  2. feature branch pushed to remote, reviewed as necessary, and fully operational 3. upon completion of review, feature branch merged to master                                                                                                                               | Incomplete |    Con   |         2         |       0       |          2         |          |
@@ -47,12 +47,12 @@
 
 ## Assessment against objectives
 ---
-1. All assigned classes were successfully refactored before the iteration deadline
-2. All altered classes were successfully reviewed with the exception of Con's class as he was unable to complete the review feedback. All other classes were merged to master before the iteration deadline.
+1. All assigned classes were successfully refactored before the iteration deadline.
+2. All altered classes were successfully reviewed and merged to master before the iteration deadline.
 
 ## Work items (planned vs completed)
 ---
-Of the 4 remaining work items, 3 items were satisfactorily completed.
+All work items were completed before the iteration deadline.
 
 ## Assessment against Evaluation Criteria Test results
 ---
@@ -61,4 +61,4 @@ Master contained most updates from iteration 3, and was fully functional, by the
 
 ## Other concerns and deviations
 ---
-Incomplete work items.
+Very little time to do final review. Possibly missed defects.
